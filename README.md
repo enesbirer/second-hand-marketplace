@@ -1,40 +1,37 @@
-# BİRER Isıtma Sistemleri - İkinci El Pazaryeri Uygulaması
+# BİRER Isıtma Sistemleri — İkinci El Pazaryeri
 
-Bu proje, Amasya Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisi **Enes Birer** tarafından geliştirilmiş, özellikle ısıtma sistemleri (kombi, petek vb.) üzerine odaklanmış modern bir ikinci el pazaryeri uygulamasıdır.
+A marketplace web application concept focused on second-hand heating equipment such as boilers and radiators. The project was developed to explore a practical catalogue and product-management workflow for a local business.
 
-## 👨‍💻 Geliştirici Hakkında
-**Enes Birer**  
-Amasya Üniversitesi - Bilgisayar Mühendisliği (3. Sınıf Öğrencisi)  
-Yazılım geliştirme süreçlerine ve modern web teknolojilerine ilgi duyan bir mühendis adayıyım. Bu uygulama, hem yerel bir işletmenin dijital dönüşümünü sağlamak hem de kullanıcı dostu bir ticaret platformu oluşturmak amacıyla geliştirilmiştir.
+## Features
 
-## 🚀 Proje Özellikleri
-- **Modern Arayüz:** Tailwind CSS kullanılarak oluşturulmuş, hızlı ve tamamen mobil uyumlu (responsive) tasarım.
-- **Admin Paneli:** Ürün ekleme, silme ve güncelleme işlemlerinin yapılabildiği şık ve kullanışlı yönetim arayüzü.
-- **Çoklu Resim Desteği:** Her ürün için birden fazla fotoğraf yükleme ve detay sayfasında galeri olarak görüntüleme.
-- **Akıllı Bildirim Sistemi:** İşlem sonuçlarını anında bildiren modern Toast mesajları ve özel onay pencereleri.
-- **Otomatik Görsel Atama:** Resim seçilmeyen ürünlere işletmeye ait profesyonel fotoğrafların rastgele atanması.
-- **WhatsApp Entegrasyonu:** Müşterilerin ürün detay sayfasından doğrudan işletme sahibiyle iletişime geçebilmesi.
-- **Konum Desteği:** Google Maps entegrasyonu ile dükkan konumuna kolay erişim.
+- Product catalogue for heating equipment
+- Category and product filtering
+- Product detail views with image galleries
+- Admin area for creating, editing and removing listings
+- Toast notifications and confirmation dialogs
+- WhatsApp and map links for customer enquiries, where configured
+- Responsive layout for mobile and desktop
 
-## 🛠️ Kullanılan Teknolojiler
-- **Frontend:** HTML5, Tailwind CSS, JavaScript (ES6+)
-- **Backend:** PHP (PDO ile güvenli veritabanı bağlantısı)
-- **Veritabanı:** MySQL
-- **İkonlar & Fontlar:** FontAwesome, Google Fonts (Plus Jakarta Sans)
+## Technology
 
-## 📦 Kurulum ve Çalıştırma
-Projeyi yerel makinenizde çalıştırmak için:
-1. Bir PHP sunucusu (XAMPP, WAMP vb.) veya Python yerleşik sunucusunu kullanabilirsiniz.
-2. Python ile çalıştırmak için terminale:
-   ```bash
-   python -m http.server 8000
-   ```
-3. Tarayıcıdan `http://localhost:8000` adresine giderek uygulamayı görüntüleyebilirsiniz.
+- HTML5, CSS and JavaScript
+- PHP with PDO
+- MySQL
+- Tailwind CSS
+- Font Awesome and Google Fonts
 
-## 📞 İletişim
-**İşletme Sahibi:** Ramazan Birer  
-**Telefon:** 0535 341 85 67  
-**Adres:** Cumhuriyet Mah., Darcan Sok., Lüleburgaz, Kırklareli
+## Local setup
 
----
-*Bu proje eğitim ve yerel işletme desteği amaçlı geliştirilmiştir.*
+The application requires a PHP environment (for example, XAMPP) and a MySQL database.
+
+1. Clone the repository.
+2. Configure the database connection in the project configuration.
+3. Import the project's database schema or setup SQL, if included.
+4. Configure a local web server to serve the project directory.
+5. Open the local site through the configured server.
+
+Do not expose database credentials, administrator passwords or private business contact details in the repository. Configure production secrets outside version control.
+
+## Project notes
+
+This repository is a development snapshot. Review the current source and database setup files before deploying it; the instructions may need adjustment for a new environment.
